@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soundwave</title>
+<link href="https://fonts.googleapis.com/css2?family=Irish+Grover&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">🎵 Soundwave</div>
+  <div class="nav-right">
+    <button class="btn-white">Sign in</button>
+    <button class="btn-dark">Create account</button>
+    <span class="artist">For artist</span>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <p class="tagline">— DENGARKAN MUSIC FAVORITMU —</p>
+  <h1>Discover <span>Sounds</span> You Love</h1>
+  <div class="search">
+    <input type="text" placeholder="🔍  Search for artists, bands, podcast">
+  </div>
+  <div class="categories">
+    <span>Trending</span>
+    <span>Pop Indonesia</span>
+    <span>Playlist</span>
+    <span>Podcast</span>
+  </div>
+</section>
+
+<!-- BANNER -->
+<section class="banner">
+  <div class="slider">
+    <div class="slide-item">
+      <img src="tiara.png" alt="Kupu-kupu">
+      <div class="overlay"></div>
+      <div class="play-btn">▶</div>
+    </div>
+    <div class="slide-item">
+      <img src="tenxi.png" alt="Garam & Madu">
+      <div class="overlay"></div>
+      <div class="play-btn">▶</div>
+    </div>
+    <div class="slide-item">
+      <img src="raim.png" alt="Lesung Pipi">
+      <div class="overlay"></div>
+      <div class="play-btn">▶</div>
+    </div>
+  </div>
+</section>
+
+<!-- LAYOUT: sidebar + konten -->
+<div class="page-wrapper">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <h3>Beranda</h3>
+    <ul>
+      <li>Trending</li>
+      <li>Discover</li>
+      <li>Radio</li>
+      <li>Favorite</li>
+    </ul>
+    <p class="playlist-title">Playlist saya</p>
+    <ul>
+      <li>Pagi udah nyampe</li>
+      <li>Late night</li>
+      <li>Melankolis</li>
+    </ul>
+  </aside>
+
+  <!-- MAIN CONTENT -->
+  <main class="main-scroll">
+
+    <div class="section-title">
+      <h2>Popular song</h2>
+      <span>Lihat semua →</span>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <img src="sedia.png" alt="Sedia Aku Sebelum Hujan">
+        <h4>Sedia Aku Sebelum Hujan</h4>
+        <p>Idgitaf</p>
+      </div>
+      <div class="card">
+        <img src="bahagia lagi.png" alt="Bahagia Lagi">
+        <h4>Bahagia Lagi</h4>
+        <p>Piche Kota</p>
+      </div>
+      <div class="card">
+        <img src="puting beliung.png" alt="Puting Beliung">
+        <h4>Puting Beliung</h4>
+        <p>Tenxi, Jemsi</p>
+      </div>
+      <div class="card">
+        <img src="everything.png" alt="Everything You Are">
+        <h4>Everything You Are</h4>
+        <p>Feast</p>
+      </div>
+      <div class="card">
+        <img src="bersanja.png" alt="Bersenja Gurau">
+        <h4>Bersenja Gurau</h4>
+        <p>Raim Laode</p>
+      </div>
+    </div>
+
+    <div class="section-title">
+      <h2>Recommended for you</h2>
+      <span>Lihat semua →</span>
+    </div>
+
+    <div class="list">
+      <div class="music">
+        <span class="play">▶</span>
+        <div class="song-info">
+          <p class="title">Kota ini tak sama tanpamu</p>
+          <small class="artist-name">Nadhif Basmalah</small>
+        </div>
+      </div>
+      <div class="music">
+        <span class="play">▶</span>
+        <div class="song-info">
+          <p class="title">Tarot</p>
+          <small class="artist-name">Feast</small>
+        </div>
+      </div>
+      <div class="music">
+        <span class="play">▶</span>
+        <div class="song-info">
+          <p class="title">Somebody's Pleasure</p>
+          <small class="artist-name">Aziz Hendra</small>
+        </div>
+      </div>
+      <div class="music">
+        <span class="play">▶</span>
+        <div class="song-info">
+          <p class="title">Mangu</p>
+          <small class="artist-name">Fourtwnty</small>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+</div>
+
+
+<!-- PLAYER BAR (STICKY BOTTOM) -->
+<div class="player-bar">
+
+  <!-- Kiri: info lagu -->
+  <div class="player-info">
+    <img class="player-thumb" src="sedia.png" alt="cover">
+    <div class="player-text">
+      <div class="player-title">Sedia Aku Sebelum Hujan</div>
+      <div class="player-artist">Idgitaf</div>
+    </div>
+  </div>
+
+  <!-- Tengah: kontrol + progress -->
+  <div class="player-controls">
+    <div class="player-buttons">
+      <button class="ctrl-btn" title="Shuffle">⇄</button>
+      <button class="ctrl-btn" title="Previous">⏮</button>
+      <button class="ctrl-btn play-main" title="Play">▶</button>
+      <button class="ctrl-btn" title="Next">⏭</button>
+      <button class="ctrl-btn" title="Repeat">↺</button>
+    </div>
+    <div class="player-progress">
+      <span class="progress-time">1:24</span>
+      <div class="progress-bar">
+        <div class="progress-fill"></div>
+      </div>
+      <span class="progress-time">3:52</span>
+    </div>
+  </div>
+
+  <!-- Kanan: volume -->
+  <div class="player-volume">
+    <span class="vol-icon">🔊</span>
+    <div class="vol-bar">
+      <div class="vol-fill"></div>
+    </div>
+  </div>
+
+</div>
+
+</body>
+</html>
